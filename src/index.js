@@ -4,7 +4,7 @@ import {create} from "@frontify/frontify-finder";
 import logo from './logo.svg';
 
 const CTA = 'Select files from Frontify';
-const FINDER_CLIENT_ID = 'client-ruf7c6vvzyn3d4fp';
+const FINDER_CLIENT_ID = 'contentful';
 
 setup({
     cta: CTA,
