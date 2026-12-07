@@ -62,6 +62,7 @@ function renderDialog(sdk) {
             sdk.notifier.error('Selection of assets was cancelled');
             document.getElementById('root').style.height = "auto";
             document.querySelector("iframe.frontify-finder-iframe")?.remove();
+            sdk.close();
         });
     };
 
